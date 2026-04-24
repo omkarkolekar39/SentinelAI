@@ -1,0 +1,518 @@
+[
+  {
+    "event": "fraud_alert",
+    "dataset_id": "dataset-20260424151312",
+    "model_version": "v2",
+    "payload": {
+      "account_id": "ACC-00079",
+      "transaction_id": "TXN-00079",
+      "risk_score": 15.41,
+      "risk_category": "High Risk",
+      "ae_loss": 1.041438,
+      "if_score": 0.55506,
+      "is_anomaly": true,
+      "features": {
+        "Time_of_Day": 21.4091,
+        "Distance_from_Home": 40.742,
+        "Device_Trust_Score": 0.7169,
+        "Purchase_Frequency": 4.8779
+      },
+      "explanation_source": "deterministic-surrogate",
+      "explanation": [
+        {
+          "feature": "Purchase_Frequency",
+          "contribution": 1.335,
+          "value": 4.8779
+        },
+        {
+          "feature": "Time_of_Day",
+          "contribution": 1.2926,
+          "value": 21.4091
+        },
+        {
+          "feature": "Device_Trust_Score",
+          "contribution": 1.0177,
+          "value": 0.7169
+        },
+        {
+          "feature": "Distance_from_Home",
+          "contribution": 0.0234,
+          "value": 40.742
+        }
+      ]
+    }
+  },
+  {
+    "event": "fraud_alert",
+    "dataset_id": "dataset-20260424151312",
+    "model_version": "v2",
+    "payload": {
+      "account_id": "ACC-00083",
+      "transaction_id": "TXN-00083",
+      "risk_score": 62.56,
+      "risk_category": "High Risk",
+      "ae_loss": 20.470888,
+      "if_score": 0.806913,
+      "is_anomaly": true,
+      "features": {
+        "Time_of_Day": 3.5,
+        "Distance_from_Home": 850.0,
+        "Device_Trust_Score": 0.1,
+        "Purchase_Frequency": 1.6836
+      },
+      "explanation_source": "deterministic-surrogate",
+      "explanation": [
+        {
+          "feature": "Distance_from_Home",
+          "contribution": 6.9138,
+          "value": 850.0
+        },
+        {
+          "feature": "Device_Trust_Score",
+          "contribution": 5.8672,
+          "value": 0.1
+        },
+        {
+          "feature": "Time_of_Day",
+          "contribution": 1.2632,
+          "value": 3.5
+        },
+        {
+          "feature": "Purchase_Frequency",
+          "contribution": 0.8366,
+          "value": 1.6836
+        }
+      ]
+    }
+  },
+  {
+    "event": "fraud_alert",
+    "dataset_id": "dataset-20260424151312",
+    "model_version": "v2",
+    "payload": {
+      "account_id": "ACC-00146",
+      "transaction_id": "TXN-00146",
+      "risk_score": 100.0,
+      "risk_category": "High Risk",
+      "ae_loss": 49.470261,
+      "if_score": 0.857829,
+      "is_anomaly": true,
+      "features": {
+        "Time_of_Day": 12.5338,
+        "Distance_from_Home": 1200.0,
+        "Device_Trust_Score": 0.05,
+        "Purchase_Frequency": 15.0
+      },
+      "explanation_source": "deterministic-surrogate",
+      "explanation": [
+        {
+          "feature": "Distance_from_Home",
+          "contribution": 9.8939,
+          "value": 1200.0
+        },
+        {
+          "feature": "Purchase_Frequency",
+          "contribution": 8.2163,
+          "value": 15.0
+        },
+        {
+          "feature": "Device_Trust_Score",
+          "contribution": 6.2602,
+          "value": 0.05
+        },
+        {
+          "feature": "Time_of_Day",
+          "contribution": 0.026,
+          "value": 12.5338
+        }
+      ]
+    }
+  },
+  {
+    "event": "fraud_alert",
+    "dataset_id": "dataset-20260424154741",
+    "model_version": "v4",
+    "payload": {
+      "account_id": "ACC-00079",
+      "transaction_id": "TXN-00079",
+      "risk_score": 15.41,
+      "risk_category": "High Risk",
+      "ae_loss": 1.041438,
+      "if_score": 0.55506,
+      "is_anomaly": true,
+      "features": {
+        "Time_of_Day": 21.4091,
+        "Distance_from_Home": 40.742,
+        "Device_Trust_Score": 0.7169,
+        "Purchase_Frequency": 4.8779
+      },
+      "explanation_source": "deterministic-surrogate",
+      "explanation": [
+        {
+          "feature": "Purchase_Frequency",
+          "contribution": 1.335,
+          "value": 4.8779
+        },
+        {
+          "feature": "Time_of_Day",
+          "contribution": 1.2926,
+          "value": 21.4091
+        },
+        {
+          "feature": "Device_Trust_Score",
+          "contribution": 1.0177,
+          "value": 0.7169
+        },
+        {
+          "feature": "Distance_from_Home",
+          "contribution": 0.0234,
+          "value": 40.742
+        }
+      ]
+    }
+  },
+  {
+    "event": "fraud_alert",
+    "dataset_id": "dataset-20260424154741",
+    "model_version": "v4",
+    "payload": {
+      "account_id": "ACC-00083",
+      "transaction_id": "TXN-00083",
+      "risk_score": 62.56,
+      "risk_category": "High Risk",
+      "ae_loss": 20.470888,
+      "if_score": 0.806913,
+      "is_anomaly": true,
+      "features": {
+        "Time_of_Day": 3.5,
+        "Distance_from_Home": 850.0,
+        "Device_Trust_Score": 0.1,
+        "Purchase_Frequency": 1.6836
+      },
+      "explanation_source": "deterministic-surrogate",
+      "explanation": [
+        {
+          "feature": "Distance_from_Home",
+          "contribution": 6.9138,
+          "value": 850.0
+        },
+        {
+          "feature": "Device_Trust_Score",
+          "contribution": 5.8672,
+          "value": 0.1
+        },
+        {
+          "feature": "Time_of_Day",
+          "contribution": 1.2632,
+          "value": 3.5
+        },
+        {
+          "feature": "Purchase_Frequency",
+          "contribution": 0.8366,
+          "value": 1.6836
+        }
+      ]
+    }
+  },
+  {
+    "event": "fraud_alert",
+    "dataset_id": "dataset-20260424154741",
+    "model_version": "v4",
+    "payload": {
+      "account_id": "ACC-00146",
+      "transaction_id": "TXN-00146",
+      "risk_score": 100.0,
+      "risk_category": "High Risk",
+      "ae_loss": 49.470261,
+      "if_score": 0.857829,
+      "is_anomaly": true,
+      "features": {
+        "Time_of_Day": 12.5338,
+        "Distance_from_Home": 1200.0,
+        "Device_Trust_Score": 0.05,
+        "Purchase_Frequency": 15.0
+      },
+      "explanation_source": "deterministic-surrogate",
+      "explanation": [
+        {
+          "feature": "Distance_from_Home",
+          "contribution": 9.8939,
+          "value": 1200.0
+        },
+        {
+          "feature": "Purchase_Frequency",
+          "contribution": 8.2163,
+          "value": 15.0
+        },
+        {
+          "feature": "Device_Trust_Score",
+          "contribution": 6.2602,
+          "value": 0.05
+        },
+        {
+          "feature": "Time_of_Day",
+          "contribution": 0.026,
+          "value": 12.5338
+        }
+      ]
+    }
+  },
+  {
+    "event": "fraud_alert",
+    "dataset_id": "dataset-20260424154949",
+    "model_version": "v4",
+    "payload": {
+      "account_id": "ACC-00079",
+      "transaction_id": "TXN-00079",
+      "risk_score": 15.41,
+      "risk_category": "High Risk",
+      "ae_loss": 1.041438,
+      "if_score": 0.55506,
+      "is_anomaly": true,
+      "features": {
+        "Time_of_Day": 21.4091,
+        "Distance_from_Home": 40.742,
+        "Device_Trust_Score": 0.7169,
+        "Purchase_Frequency": 4.8779
+      },
+      "explanation_source": "deterministic-surrogate",
+      "explanation": [
+        {
+          "feature": "Purchase_Frequency",
+          "contribution": 1.335,
+          "value": 4.8779
+        },
+        {
+          "feature": "Time_of_Day",
+          "contribution": 1.2926,
+          "value": 21.4091
+        },
+        {
+          "feature": "Device_Trust_Score",
+          "contribution": 1.0177,
+          "value": 0.7169
+        },
+        {
+          "feature": "Distance_from_Home",
+          "contribution": 0.0234,
+          "value": 40.742
+        }
+      ]
+    }
+  },
+  {
+    "event": "fraud_alert",
+    "dataset_id": "dataset-20260424154949",
+    "model_version": "v4",
+    "payload": {
+      "account_id": "ACC-00083",
+      "transaction_id": "TXN-00083",
+      "risk_score": 62.56,
+      "risk_category": "High Risk",
+      "ae_loss": 20.470888,
+      "if_score": 0.806913,
+      "is_anomaly": true,
+      "features": {
+        "Time_of_Day": 3.5,
+        "Distance_from_Home": 850.0,
+        "Device_Trust_Score": 0.1,
+        "Purchase_Frequency": 1.6836
+      },
+      "explanation_source": "deterministic-surrogate",
+      "explanation": [
+        {
+          "feature": "Distance_from_Home",
+          "contribution": 6.9138,
+          "value": 850.0
+        },
+        {
+          "feature": "Device_Trust_Score",
+          "contribution": 5.8672,
+          "value": 0.1
+        },
+        {
+          "feature": "Time_of_Day",
+          "contribution": 1.2632,
+          "value": 3.5
+        },
+        {
+          "feature": "Purchase_Frequency",
+          "contribution": 0.8366,
+          "value": 1.6836
+        }
+      ]
+    }
+  },
+  {
+    "event": "fraud_alert",
+    "dataset_id": "dataset-20260424154949",
+    "model_version": "v4",
+    "payload": {
+      "account_id": "ACC-00146",
+      "transaction_id": "TXN-00146",
+      "risk_score": 100.0,
+      "risk_category": "High Risk",
+      "ae_loss": 49.470261,
+      "if_score": 0.857829,
+      "is_anomaly": true,
+      "features": {
+        "Time_of_Day": 12.5338,
+        "Distance_from_Home": 1200.0,
+        "Device_Trust_Score": 0.05,
+        "Purchase_Frequency": 15.0
+      },
+      "explanation_source": "deterministic-surrogate",
+      "explanation": [
+        {
+          "feature": "Distance_from_Home",
+          "contribution": 9.8939,
+          "value": 1200.0
+        },
+        {
+          "feature": "Purchase_Frequency",
+          "contribution": 8.2163,
+          "value": 15.0
+        },
+        {
+          "feature": "Device_Trust_Score",
+          "contribution": 6.2602,
+          "value": 0.05
+        },
+        {
+          "feature": "Time_of_Day",
+          "contribution": 0.026,
+          "value": 12.5338
+        }
+      ]
+    }
+  },
+  {
+    "event": "fraud_alert",
+    "dataset_id": "dataset-20260424155037",
+    "model_version": "v4",
+    "payload": {
+      "account_id": "ACC-00079",
+      "transaction_id": "TXN-00079",
+      "risk_score": 15.41,
+      "risk_category": "High Risk",
+      "ae_loss": 1.041438,
+      "if_score": 0.55506,
+      "is_anomaly": true,
+      "features": {
+        "Time_of_Day": 21.4091,
+        "Distance_from_Home": 40.742,
+        "Device_Trust_Score": 0.7169,
+        "Purchase_Frequency": 4.8779
+      },
+      "explanation_source": "deterministic-surrogate",
+      "explanation": [
+        {
+          "feature": "Purchase_Frequency",
+          "contribution": 1.335,
+          "value": 4.8779
+        },
+        {
+          "feature": "Time_of_Day",
+          "contribution": 1.2926,
+          "value": 21.4091
+        },
+        {
+          "feature": "Device_Trust_Score",
+          "contribution": 1.0177,
+          "value": 0.7169
+        },
+        {
+          "feature": "Distance_from_Home",
+          "contribution": 0.0234,
+          "value": 40.742
+        }
+      ]
+    }
+  },
+  {
+    "event": "fraud_alert",
+    "dataset_id": "dataset-20260424155037",
+    "model_version": "v4",
+    "payload": {
+      "account_id": "ACC-00083",
+      "transaction_id": "TXN-00083",
+      "risk_score": 62.56,
+      "risk_category": "High Risk",
+      "ae_loss": 20.470888,
+      "if_score": 0.806913,
+      "is_anomaly": true,
+      "features": {
+        "Time_of_Day": 3.5,
+        "Distance_from_Home": 850.0,
+        "Device_Trust_Score": 0.1,
+        "Purchase_Frequency": 1.6836
+      },
+      "explanation_source": "deterministic-surrogate",
+      "explanation": [
+        {
+          "feature": "Distance_from_Home",
+          "contribution": 6.9138,
+          "value": 850.0
+        },
+        {
+          "feature": "Device_Trust_Score",
+          "contribution": 5.8672,
+          "value": 0.1
+        },
+        {
+          "feature": "Time_of_Day",
+          "contribution": 1.2632,
+          "value": 3.5
+        },
+        {
+          "feature": "Purchase_Frequency",
+          "contribution": 0.8366,
+          "value": 1.6836
+        }
+      ]
+    }
+  },
+  {
+    "event": "fraud_alert",
+    "dataset_id": "dataset-20260424155037",
+    "model_version": "v4",
+    "payload": {
+      "account_id": "ACC-00146",
+      "transaction_id": "TXN-00146",
+      "risk_score": 100.0,
+      "risk_category": "High Risk",
+      "ae_loss": 49.470261,
+      "if_score": 0.857829,
+      "is_anomaly": true,
+      "features": {
+        "Time_of_Day": 12.5338,
+        "Distance_from_Home": 1200.0,
+        "Device_Trust_Score": 0.05,
+        "Purchase_Frequency": 15.0
+      },
+      "explanation_source": "deterministic-surrogate",
+      "explanation": [
+        {
+          "feature": "Distance_from_Home",
+          "contribution": 9.8939,
+          "value": 1200.0
+        },
+        {
+          "feature": "Purchase_Frequency",
+          "contribution": 8.2163,
+          "value": 15.0
+        },
+        {
+          "feature": "Device_Trust_Score",
+          "contribution": 6.2602,
+          "value": 0.05
+        },
+        {
+          "feature": "Time_of_Day",
+          "contribution": 0.026,
+          "value": 12.5338
+        }
+      ]
+    }
+  }
+]

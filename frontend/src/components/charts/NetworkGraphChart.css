@@ -1,0 +1,46 @@
+.network-graph-chart {
+  display: grid;
+  gap: 16px;
+}
+
+.network-graph-chart__summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: var(--text-secondary);
+}
+
+.network-graph-chart__canvas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+}
+
+.network-graph-chart__node {
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.network-graph-chart__node strong,
+.network-graph-chart__node span {
+  display: block;
+}
+
+.network-graph-chart__node span {
+  margin-top: 8px;
+  color: var(--text-secondary);
+}
+
+.network-graph-chart__node--high {
+  box-shadow: inset 0 0 0 1px rgba(255, 107, 107, 0.22);
+}
+
+.network-graph-chart__node--medium {
+  box-shadow: inset 0 0 0 1px rgba(246, 200, 95, 0.22);
+}
+
+.network-graph-chart__node--low {
+  box-shadow: inset 0 0 0 1px rgba(56, 211, 159, 0.22);
+}

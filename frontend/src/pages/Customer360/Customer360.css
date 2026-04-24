@@ -1,0 +1,60 @@
+.customer-360__feature-list,
+.customer-360__history-item {
+  display: grid;
+  gap: 12px;
+}
+
+.customer-360__search-shell {
+  display: grid;
+  gap: 12px;
+  min-width: min(420px, 100%);
+}
+
+.customer-360__search-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.customer-360__search-input .input-field {
+  flex: 1;
+}
+
+.customer-360__search-results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.customer-360__search-result {
+  display: grid;
+  gap: 2px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(124, 146, 193, 0.16);
+  background: rgba(245, 248, 255, 0.92);
+  text-align: left;
+  color: var(--text-primary);
+}
+
+.customer-360__search-result span {
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+}
+
+.customer-360__search-result--active {
+  border-color: rgba(44, 127, 255, 0.26);
+  box-shadow: 0 12px 22px rgba(44, 127, 255, 0.12);
+}
+
+.customer-360__feature,
+.customer-360__history-item {
+  padding: 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.customer-360__feature span,
+.customer-360__history-item span {
+  color: var(--text-secondary);
+}

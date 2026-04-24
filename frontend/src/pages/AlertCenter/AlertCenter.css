@@ -1,0 +1,18 @@
+.alert-center__notification {
+  padding: 16px 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(228, 89, 89, 0.14);
+  background: linear-gradient(135deg, rgba(255, 239, 239, 0.94), rgba(255, 247, 247, 0.98));
+  display: grid;
+  gap: 6px;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.alert-center__notification:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 26px rgba(229, 95, 95, 0.12);
+}
+
+.alert-center__notification span {
+  color: var(--text-secondary);
+}

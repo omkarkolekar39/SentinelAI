@@ -1,0 +1,17 @@
+{
+  "version": "v2",
+  "created_at": "2026-04-24T15:13:17.459103+05:30",
+  "feature_columns": [
+    "Time_of_Day",
+    "Distance_from_Home",
+    "Device_Trust_Score",
+    "Purchase_Frequency"
+  ],
+  "metrics": {
+    "mean_risk_score": 7.07,
+    "max_risk_score": 100.0,
+    "validation_loss": 2.816556,
+    "reconstruction_mean": 0.976868
+  },
+  "input_dim": 4
+}

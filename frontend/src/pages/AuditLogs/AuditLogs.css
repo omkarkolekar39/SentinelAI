@@ -1,0 +1,7 @@
+.audit-logs__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: var(--text-secondary);
+}

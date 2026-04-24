@@ -1,0 +1,88 @@
+.risk-directory__tabs-shell {
+  display: grid;
+  gap: 18px;
+}
+
+.risk-directory__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.risk-directory__tab {
+  display: grid;
+  gap: 4px;
+  min-width: 180px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(124, 146, 193, 0.16);
+  background: rgba(245, 248, 255, 0.9);
+  text-align: left;
+  color: var(--text-primary);
+}
+
+.risk-directory__tab span {
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+}
+
+.risk-directory__tab--active {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 28px rgba(39, 68, 122, 0.12);
+}
+
+.risk-directory__tab--high.risk-directory__tab--active {
+  border-color: rgba(234, 87, 87, 0.24);
+}
+
+.risk-directory__tab--medium.risk-directory__tab--active {
+  border-color: rgba(239, 182, 48, 0.24);
+}
+
+.risk-directory__tab--low.risk-directory__tab--active {
+  border-color: rgba(43, 173, 102, 0.24);
+}
+
+.risk-directory__panel {
+  display: grid;
+  gap: 16px;
+  padding: 6px 0 0;
+}
+
+.risk-directory__panel--high {
+  box-shadow: inset 0 0 0 1px rgba(234, 87, 87, 0.16);
+}
+
+.risk-directory__panel--medium {
+  box-shadow: inset 0 0 0 1px rgba(239, 182, 48, 0.16);
+}
+
+.risk-directory__panel--low {
+  box-shadow: inset 0 0 0 1px rgba(43, 173, 102, 0.16);
+}
+
+.risk-directory__panel-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.risk-directory__load-more {
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: rgba(245, 248, 255, 0.92);
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.risk-directory__load-more--complete {
+  background: rgba(43, 173, 102, 0.08);
+  color: #1f7e4b;
+}
+
+@media (max-width: 900px) {
+  .risk-directory__panel-header {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+torch
+sqlalchemy
+passlib
+bcrypt
+python-jose
+python-multipart
+mlflow
+redis
+kafka-python

@@ -1,0 +1,4 @@
+.admin-dashboard__summary {
+  display: grid;
+  gap: 12px;
+}

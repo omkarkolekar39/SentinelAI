@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Urbanist:wght@500;600;700;800;900&display=swap');
+
+:root {
+  color-scheme: light;
+  --bg-primary: #eef3fb;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: rgba(255, 255, 255, 0.84);
+  --panel-border: rgba(148, 163, 184, 0.16);
+  --panel-shadow: 0 24px 60px rgba(15, 23, 42, 0.1);
+  --text-primary: #10233e;
+  --text-secondary: #58708d;
+  --text-muted: #8798af;
+  --accent-cyan: #14b8a6;
+  --accent-blue: #2563eb;
+  --accent-green: #16a34a;
+  --accent-yellow: #c9a961;
+  --accent-red: #ef4444;
+  --font-heading: 'Urbanist', 'Segoe UI Variable', sans-serif;
+  --font-body: 'Manrope', 'Segoe UI Variable', sans-serif;
+  --sidebar-width: 264px;
+  --sidebar-width-collapsed: 94px;
+  --navbar-height: 82px;
+  --content-max: 1600px;
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --transition-fast: 180ms ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.16), transparent 28%),
+    radial-gradient(circle at top right, rgba(20, 184, 166, 0.1), transparent 22%),
+    radial-gradient(circle at 80% 20%, rgba(201, 169, 97, 0.14), transparent 18%),
+    radial-gradient(circle at bottom right, rgba(37, 99, 235, 0.08), transparent 24%),
+    linear-gradient(180deg, #f8fbff 0%, #eef3fb 48%, #f6f9ff 100%);
+  color: var(--text-primary);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.page__title,
+.section-title,
+.navbar__title,
+.stat-card__value {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.page__eyebrow,
+.navbar__eyebrow,
+.stat-card__label,
+.sidebar__nav-label,
+.sidebar__section-label {
+  font-family: var(--font-heading);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(129, 148, 171, 0.35);
+  border-radius: 999px;
+}

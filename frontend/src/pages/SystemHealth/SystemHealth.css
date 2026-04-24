@@ -1,0 +1,29 @@
+.system-health__panel {
+  display: grid;
+  gap: 18px;
+}
+
+.system-health__list {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.system-health__item {
+  padding: 18px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.64);
+  border: 1px solid rgba(144, 164, 192, 0.18);
+  display: grid;
+  gap: 6px;
+}
+
+.system-health__item span {
+  color: var(--text-secondary);
+}
+
+@media (max-width: 720px) {
+  .system-health__list {
+    grid-template-columns: 1fr;
+  }
+}

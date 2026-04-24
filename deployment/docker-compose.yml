@@ -1,0 +1,6 @@
+version: "3.9"
+
+services:
+  note:
+    image: alpine:3.20
+    command: ["sh", "-c", "echo SentinelAI deployment scaffold ready"]

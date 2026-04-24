@@ -1,0 +1,4 @@
+.simulation-lab__form {
+  display: grid;
+  gap: 16px;
+}

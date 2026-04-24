@@ -1,0 +1,11 @@
+{
+  "drift_detected": false,
+  "drift_score": 0.0,
+  "feature_shifts": {
+    "Time_of_Day": 0.0,
+    "Distance_from_Home": 0.0,
+    "Device_Trust_Score": 0.0,
+    "Purchase_Frequency": 0.0
+  },
+  "retraining_recommended": false
+}

@@ -1,0 +1,29 @@
+.reports-center__snapshot {
+  display: grid;
+  gap: 14px;
+}
+
+.reports-center__downloads {
+  display: grid;
+  gap: 18px;
+}
+
+.reports-center__download-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.reports-center__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.reports-center__meta span {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.68);
+  border: 1px solid rgba(144, 164, 192, 0.18);
+  color: var(--text-secondary);
+}

@@ -1,0 +1,21 @@
+.admin-approvals__card {
+  padding: 18px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+}
+
+.admin-approvals__card p {
+  margin: 8px 0 0;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 720px) {
+  .admin-approvals__card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

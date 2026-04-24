@@ -1,0 +1,11 @@
+.graph-insights__cluster {
+  padding: 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  display: grid;
+  gap: 6px;
+}
+
+.graph-insights__cluster span {
+  color: var(--text-secondary);
+}

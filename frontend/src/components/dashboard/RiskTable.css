@@ -1,0 +1,8 @@
+.risk-table {
+  overflow: auto;
+}
+
+.risk-table--compact .data-table th,
+.risk-table--compact .data-table td {
+  padding-block: 10px;
+}

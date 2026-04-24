@@ -1,0 +1,24 @@
+.dataset-history__summary-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.dataset-history__summary-item {
+  padding: 16px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(144, 164, 192, 0.18);
+  display: grid;
+  gap: 6px;
+}
+
+.dataset-history__summary-item span {
+  color: var(--text-secondary);
+}
+
+@media (max-width: 720px) {
+  .dataset-history__summary-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,87 @@
+.scatter-risk-chart {
+  display: grid;
+  gap: 14px;
+}
+
+.scatter-risk-chart__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.scatter-risk-chart__legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(244, 248, 255, 0.9);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.scatter-risk-chart__legend-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--legend-color);
+}
+
+.scatter-risk-chart__svg {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  border: 1px solid rgba(124, 146, 193, 0.18);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(242, 247, 255, 0.96));
+}
+
+.scatter-risk-chart__grid {
+  stroke: rgba(117, 137, 164, 0.18);
+  stroke-width: 1;
+  stroke-dasharray: 6 8;
+}
+
+.scatter-risk-chart__grid--vertical {
+  stroke-dasharray: 4 12;
+}
+
+.scatter-risk-chart__tick {
+  fill: var(--text-muted);
+  font-size: 11px;
+  font-family: var(--font-body);
+  text-anchor: middle;
+}
+
+.scatter-risk-chart__dot {
+  fill: color-mix(in srgb, var(--dot-color) 22%, white);
+  stroke: var(--dot-color);
+  stroke-width: 2;
+  opacity: 0.92;
+}
+
+.scatter-risk-chart__axis-title {
+  fill: var(--text-secondary);
+  font-size: 12px;
+  text-anchor: middle;
+  font-family: var(--font-heading);
+}
+
+.scatter-risk-chart__axis-title--y {
+  transform: rotate(-90deg);
+  transform-origin: 20px 160px;
+}
+
+.scatter-risk-chart__axis-copy {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+}
+
+@media (max-width: 720px) {
+  .scatter-risk-chart__axis-copy {
+    flex-direction: column;
+  }
+}
